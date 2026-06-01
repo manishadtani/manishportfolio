@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manish Adtani | AI Full Stack Developer & AI Architect</title>
+  <meta name="description"
+    content="Manish Adtani — AI Full Stack Developer & AI Solutions Architect. Building autonomous AI systems, scalable web apps, and intelligent workflow automation.">
+  <meta name="keywords" content="Manish Adtani, AI Full Stack Developer, AI Architect, MERN Stack, Portfolio">
+  <meta name="author" content="Manish Adtani">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&family=Fira+Code:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ===== LOADER ===== -->
+  <div class="loader" id="loader">
+
+    <!-- Floating particles -->
+    <div class="loader-particles">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Split panels for exit animation -->
+    <div class="loader-panel loader-panel--left"></div>
+    <div class="loader-panel loader-panel--right"></div>
+
+    <!-- Loader content -->
+    <div class="loader-content">
+
+      <!-- Top labels -->
+      <div class="loader-top">
+        <span class="loader-label">Portfolio</span>
+        <span class="loader-label">&copy; 2025</span>
+      </div>
+
+      <!-- Center: Name + Role -->
+      <div class="loader-center">
+        <h1 class="loader-name loader-name--first" data-split>MANISH</h1>
+        <h1 class="loader-name loader-name--last" data-split>ADTANI</h1>
+        <div class="loader-role">
+          <span class="loader-role__text" id="typewriterText"></span>
+          <span class="loader-role__cursor">_</span>
+        </div>
+      </div>
+
+      <!-- Bottom: Counter + Progress -->
+      <div class="loader-bottom">
+        <div class="loader-counter">
+          <span class="loader-counter__num" id="counterNum">0</span>
+          <span class="loader-counter__pct">%</span>
+        </div>
+        <div class="loader-progress">
+          <div class="loader-progress__fill" id="progressFill"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main" id="main">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+
+      <!-- Navigation (sticky) -->
+      <nav class="nav" id="nav">
+        <a href="#" class="nav__logo"><img src="logom1.png" alt="Manish Adtani" class="nav__logo-img"></a>
+        <div class="nav__links">
+          <a href="#about" class="nav__link">About</a>
+          <a href="#experience" class="nav__link">Experience</a>
+          <a href="#skills" class="nav__link">Skills</a>
+          <a href="#projects" class="nav__link">Projects</a>
+          <a href="#contact" class="nav__link nav__link--cta">Let's Talk</a>
+        </div>
+        <button class="nav__hamburger" id="navHamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="hero__content">
+        <div class="hero__tag">
+          <span class="hero__tag-dot"></span>
+          <span class="hero__tag-text">Available for opportunities</span>
+        </div>
+
+        <h1 class="hero__title">
+          <span class="hero__line"><span class="hero__line-inner">I BUILD</span></span>
+          <span class="hero__line"><span class="hero__line-inner hero__line-inner--accent">AUTONOMOUS</span></span>
+          <span class="hero__line"><span class="hero__line-inner">AI SYSTEMS</span></span>
+        </h1>
+
+        <p class="hero__subtitle">
+          AI Full Stack Developer & AI Solutions Architect — turning
+          manual bottlenecks into autonomous revenue engines.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary" id="btnContact">
+            <span class="btn__text">Get in Touch</span>
+            <span class="btn__hover-fill"></span>
+          </a>
+          <a href="#projects" class="btn btn--outline" id="btnProjects">
+            <span class="btn__text">View Work</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Footer -->
+      <div class="hero__footer">
+        <div class="hero__scroll">
+          <span>Scroll</span>
+          <div class="hero__scroll-line"></div>
+        </div>
+        <div class="hero__location">
+          <span>Noida, India</span>
+          <span class="hero__time" id="heroTime"></span>
+        </div>
+      </div>
+
+      <!-- 3D Globe -->
+      <div class="hero__globe" id="heroGlobe"></div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+      <div class="about__grid">
+
+        <!-- Left: Text -->
+        <div class="about__text">
+          <span class="section__label">About Me</span>
+          <h2 class="section__title about__title">
+            Turning Manual Chaos Into
+            <span class="accent">Autonomous Engines</span>
+          </h2>
+          <p class="about__desc">
+            Most high-ticket businesses lose up to 40% of their leads because they can't respond fast enough. I fix that.
+          </p>
+          <p class="about__desc">
+            With a foundation in <strong>AI Full Stack Development</strong> and deep expertise in <strong>Generative AI</strong> — OpenAI, LangChain, n8n — I build intelligent systems that qualify leads, handle objections, and book appointments. Autonomously. 24/7.
+          </p>
+          <p class="about__desc">
+            I don't just write code. I architect digital workforces that scale businesses without increasing headcount.
+          </p>
+
+          <!-- Stats -->
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number" data-target="40">0</span>
+              <span class="stat__symbol">%</span>
+              <span class="stat__label">Lead Conversion ↑</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number" data-target="20">0</span>
+              <span class="stat__symbol">+</span>
+              <span class="stat__label">Hours Saved / Week</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number" data-target="15">0</span>
+              <span class="stat__symbol">+</span>
+              <span class="stat__label">Projects Delivered</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Photo + Card -->
+        <div class="about__visual">
+          <div class="about__photo-wrap">
+            <div class="about__photo-frame">
+              <img src="manishlinkdin.png" alt="Manish Adtani" class="about__photo" loading="lazy">
+            </div>
+            <div class="about__card">
+              <span class="about__card-tag">Currently</span>
+              <span class="about__card-text">Building AI Sales Agents @ Auxara</span>
+            </div>
+          </div>
+          <!-- Decorative ring -->
+          <div class="about__ring"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="experience" id="experience">
+      <span class="section__label">Experience</span>
+      <h2 class="section__title">
+        Where I've <span class="accent">Made Impact</span>
+      </h2>
+
+      <div class="timeline-story">
+        <div class="timeline-story__line">
+          <div class="timeline-story__line-fill"></div>
+        </div>
+
+        <!-- Chapter 1: Current -->
+        <div class="story__chapter" data-chapter="01">
+          <div class="story__marker">
+            <div class="story__pulse"></div>
+            <div class="story__dot story__dot--active"></div>
+            <span class="story__year">2026</span>
+          </div>
+          <div class="story__card">
+            <div class="story__card-header">
+              <span class="story__status story__status--active">● Active</span>
+              <span class="story__chapter-num">Chapter 01</span>
+            </div>
+            <h3 class="story__role">AI Full Stack Developer & AI Architect</h3>
+            <span class="story__company">Auxara · Freelance</span>
+            <p class="story__desc">
+              Architecting autonomous AI sales agents using LangChain, OpenAI & n8n. Building end-to-end CRM workflows that qualify leads and book appointments 24/7.
+            </p>
+            <div class="story__tags">
+              <span>LangChain</span><span>OpenAI</span><span>n8n</span><span>Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 2 -->
+        <div class="story__chapter" data-chapter="02">
+          <div class="story__marker">
+            <div class="story__dot story__dot--active"></div>
+            <span class="story__year">2025</span>
+          </div>
+          <div class="story__card">
+            <div class="story__card-header">
+              <span class="story__status story__status--active">● Active</span>
+              <span class="story__chapter-num">Chapter 02</span>
+            </div>
+            <h3 class="story__role">AI Full Stack Developer</h3>
+            <span class="story__company">Head Fields Solutions Pvt Ltd · Noida</span>
+            <p class="story__desc">
+              Delivered BidInsight frontend end-to-end — Redux, REST API integration, role-based access control, and Stripe payment flow. Built a multi-portal CRM for ~1,000 employees. Contributing to an AI calling feature with custom LLM integration.
+            </p>
+            <div class="story__tags">
+              <span>React</span><span>Redux</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 3 -->
+        <div class="story__chapter" data-chapter="03">
+          <div class="story__marker">
+            <div class="story__dot"></div>
+            <span class="story__year">2023</span>
+          </div>
+          <div class="story__card">
+            <div class="story__card-header">
+              <span class="story__status">Completed</span>
+              <span class="story__chapter-num">Chapter 03</span>
+            </div>
+            <h3 class="story__role">MERN Stack Developer Intern</h3>
+            <span class="story__company">Global IT Providers · Jaipur</span>
+            <p class="story__desc">
+              Resolved 15+ responsive UI/UX bugs across mobile, tablet, and desktop. Implemented role-based auth UI using JWT and bcrypt. Configured CORS and environment variables for seamless frontend-backend integration.
+            </p>
+            <div class="story__tags">
+              <span>React</span><span>Express</span><span>JWT</span><span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+      <span class="section__label">Skills</span>
+      <h2 class="section__title">
+        Technologies I <span class="accent">Work With</span>
+      </h2>
+
+      <div class="skills__grid">
+
+        <!-- Column 1: Frontend -->
+        <div class="skills__col">
+          <h3 class="skills__col-title"><span class="skills__col-icon">⚡</span>Frontend</h3>
+          <div class="skills__list">
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="95"/>
+              </svg>
+              <span class="skill__pct">95%</span>
+              <span class="skill__name">React.js</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="88"/>
+              </svg>
+              <span class="skill__pct">88%</span>
+              <span class="skill__name">Next.js</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="93"/>
+              </svg>
+              <span class="skill__pct">93%</span>
+              <span class="skill__name">JavaScript ES6+</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+              </svg>
+              <span class="skill__pct">90%</span>
+              <span class="skill__name">Redux Toolkit</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="85"/>
+              </svg>
+              <span class="skill__pct">85%</span>
+              <span class="skill__name">GSAP</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="88"/>
+              </svg>
+              <span class="skill__pct">88%</span>
+              <span class="skill__name">Context API</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Column 2: Backend & AI -->
+        <div class="skills__col">
+          <h3 class="skills__col-title"><span class="skills__col-icon">🧠</span>Backend & AI</h3>
+          <div class="skills__list">
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="92"/>
+              </svg>
+              <span class="skill__pct">92%</span>
+              <span class="skill__name">Node.js</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+              </svg>
+              <span class="skill__pct">90%</span>
+              <span class="skill__name">Express.js</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="85"/>
+              </svg>
+              <span class="skill__pct">85%</span>
+              <span class="skill__name">OpenAI API</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+              </svg>
+              <span class="skill__pct">90%</span>
+              <span class="skill__name">MongoDB</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="82"/>
+              </svg>
+              <span class="skill__pct">82%</span>
+              <span class="skill__name">Redis</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="80"/>
+              </svg>
+              <span class="skill__pct">80%</span>
+              <span class="skill__name">BullMQ</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Column 3: Tools & DevOps -->
+        <div class="skills__col">
+          <h3 class="skills__col-title"><span class="skills__col-icon">🔧</span>Tools & DevOps</h3>
+          <div class="skills__list">
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+              </svg>
+              <span class="skill__pct">90%</span>
+              <span class="skill__name">Git / GitHub</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="88"/>
+              </svg>
+              <span class="skill__pct">88%</span>
+              <span class="skill__name">Vercel / Netlify</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="85"/>
+              </svg>
+              <span class="skill__pct">85%</span>
+              <span class="skill__name">Postman</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="78"/>
+              </svg>
+              <span class="skill__pct">78%</span>
+              <span class="skill__name">Google Cloud Run</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="90"/>
+              </svg>
+              <span class="skill__pct">90%</span>
+              <span class="skill__name">Vite</span>
+            </div>
+
+            <div class="skill">
+              <svg class="skill__ring" viewBox="0 0 120 120">
+                <circle class="skill__ring-bg" cx="60" cy="60" r="52"/>
+                <circle class="skill__ring-fill" cx="60" cy="60" r="52" data-percent="82"/>
+              </svg>
+              <span class="skill__pct">82%</span>
+              <span class="skill__name">Socket.io</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+      <span class="section__label">Projects</span>
+      <h2 class="section__title">
+        Featured <span class="accent">Work</span>
+      </h2>
+
+      <div class="projects__grid">
+
+        <!-- Project 1 -->
+        <div class="project-tilt">
+          <div class="project">
+            <div class="project__glow"></div>
+            <span class="project__num">01</span>
+            <div class="project__content">
+              <span class="project__type">Internal Tool · Head Fields</span>
+              <h3 class="project__title">HeadField CRM</h3>
+              <p class="project__desc">
+                Multi-portal CRM for ~1,000 employees — Super Admin, Business Admin, and Researcher/Employee roles with scoped permissions, activity monitoring, force logout, bulk CSV lead import/export, auto-distribution, and Dev Zone for script-based lead capture from any external website.
+              </p>
+              <div class="project__tags">
+                <span>React</span><span>Context API</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+              </div>
+              <div class="project__links">
+                <span class="project__link project__link--private">
+                  <span>Internal Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-tilt">
+          <div class="project">
+            <div class="project__glow"></div>
+            <span class="project__num">02</span>
+            <div class="project__content">
+              <span class="project__type">B2B SaaS · US Client</span>
+              <h3 class="project__title">BidInsight</h3>
+              <p class="project__desc">
+                B2B Bid Discovery SaaS — built complete React frontend with dashboards, subscription flows, Stripe integration, and smart search across 500+ daily listings. Consumed AI-generated bid insights via REST APIs. Designed reusable, permission-aware component library across multiple user roles and subscription tiers.
+              </p>
+              <div class="project__tags">
+                <span>React</span><span>Redux</span><span>Stripe</span><span>REST APIs</span><span>AI Insights</span>
+              </div>
+              <div class="project__links">
+                <a href="#" class="project__link">
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-tilt">
+          <div class="project">
+            <div class="project__glow"></div>
+            <span class="project__num">03</span>
+            <div class="project__content">
+              <span class="project__type">Property Consulting · US Client</span>
+              <h3 class="project__title">The Varallo Group</h3>
+              <p class="project__desc">
+                Animated, mobile-first React SPA with GSAP transitions and an Express.js admin panel with JWT auth for real-time content management by non-technical staff. Designed RESTful API with full CRUD support across property listings and client inquiries.
+              </p>
+              <div class="project__tags">
+                <span>React</span><span>GSAP</span><span>Express</span><span>JWT</span><span>MongoDB</span>
+              </div>
+              <div class="project__links">
+                <a href="#" class="project__link">
+                  <span>View Project</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__header">
+        <div>
+          <span class="section__label">Gallery</span>
+          <h2 class="section__title">
+            Project <span class="accent">Showcase</span>
+          </h2>
+        </div>
+        <div class="gallery__arrows">
+          <button class="gallery__arrow gallery__arrow--prev" id="galPrev">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="gallery__arrow gallery__arrow--next" id="galNext">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery__track-wrap">
+        <div class="gallery__track" id="galleryTrack">
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="link1.png" alt="Keyword Research" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">SEO.AI</span>
+              <span class="gallery__card-name">Keyword Research</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="link2.png" alt="Content Editor" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">SEO.AI</span>
+              <span class="gallery__card-name">Content Editor</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="link3.png" alt="SERP Analyzer" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">SEO.AI</span>
+              <span class="gallery__card-name">SERP Analyzer</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat1.png" alt="Marketing Dashboard" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Marketing Dashboard</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat2.png" alt="Bot Manager" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Bot Manager</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat3.png" alt="Leads Pipeline" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Leads Pipeline</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat4.png" alt="Engagement Analytics" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Engagement Analytics</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat5.png" alt="Lead Details" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Lead Details</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat6.png" alt="Billing Portal" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Billing Portal</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat7.png" alt="Bot Settings" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Bot Settings</span>
+            </div>
+          </div>
+
+          <div class="gallery__card">
+            <div class="gallery__card-img">
+              <img src="chat8.png" alt="Live Chat" loading="lazy">
+            </div>
+            <div class="gallery__card-info">
+              <span class="gallery__card-tag">ChatCraft</span>
+              <span class="gallery__card-name">Live Chat Widget</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox__close" id="lightboxClose">&times;</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="">
+      <div class="lightbox__nav">
+        <button class="lightbox__btn lightbox__btn--prev" id="lightboxPrev">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="lightbox__btn lightbox__btn--next" id="lightboxNext">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== CONTACT / FOOTER ===== -->
+    <section class="contact" id="contact">
+      <div class="contact__cta">
+        <span class="section__label">Get In Touch</span>
+        <h2 class="contact__title">
+          Let's Build Something<br>
+          <span class="accent">Extraordinary</span>
+        </h2>
+        <p class="contact__subtitle">
+          Have a project in mind? Need an AI-powered solution? Let's talk and turn your vision into reality.
+        </p>
+        <div class="contact__btns">
+          <a href="mailto:manishadtani99@gmail.com" class="btn btn--primary magnetic-btn" id="btnHireMe">
+            <span class="btn__text">Hire Me</span>
+            <span class="btn__hover-fill"></span>
+          </a>
+          <a href="mailto:manishadtani99@gmail.com?subject=AI%20Audit%20Request" class="btn btn--outline magnetic-btn" id="btnAudit">
+            <span class="btn__text">Get AI Audit</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Cards -->
+      <div class="contact__grid">
+        <a href="mailto:manishadtani99@gmail.com" class="contact__card">
+          <div class="contact__card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+          </div>
+          <span class="contact__card-label">Email</span>
+          <span class="contact__card-value">manishadtani99@gmail.com</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/manish-adtani-41291027b/" target="_blank" class="contact__card">
+          <div class="contact__card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <span class="contact__card-label">LinkedIn</span>
+          <span class="contact__card-value">Manish Adtani</span>
+        </a>
+
+        <a href="https://github.com/manishadtani" target="_blank" class="contact__card">
+          <div class="contact__card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <span class="contact__card-label">GitHub</span>
+          <span class="contact__card-value">@manishadtani</span>
+        </a>
+
+        <a href="tel:+916377499766" class="contact__card">
+          <div class="contact__card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span class="contact__card-label">Phone</span>
+          <span class="contact__card-value">+91 63774 99766</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <a href="#" class="footer__logo"><img src="logom1.png" alt="Manish Adtani" class="footer__logo-img"></a>
+          <p class="footer__tagline">Building autonomous systems that scale.</p>
+        </div>
+        <div class="footer__right">
+          <a href="#hero" class="footer__back-top">
+            <span>Back to Top</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <span>&copy; 2025 Manish Adtani. Crafted with precision.</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Globe -->
+  <script src="globe.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
